@@ -1,0 +1,5 @@
+2026-04-04 12:14:02.055938+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: The object is already closed [90007-240]
+2026-08-06 21:49:40.080298+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TBL_BOOK" already exists; SQL statement:
+create global temporary table HTE_tbl_book(rn_ integer not null, id bigint, author varchar(255), title varchar(255), primary key (rn_)) transactional [42101-240]
